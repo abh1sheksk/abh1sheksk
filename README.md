@@ -1,10 +1,18 @@
-<p align='center><h1>HOLA, Abhi here!</h1> <\p>
-  
-## Data Science | AI | Machine Learning
-  
+<div align='center'><b><h1> Savvy Mate, Abhi here! </div>
 <hr>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/koerabhishek/)
+### Data Science | AI | Machine Learning | Web Development
 
-[![Instagram](https://img.shields.io/badge/Instagram-red?style=for-the-badge&logo=instagram)](https://instagram.com/abh1sheksk)
+<hr>
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/koerabhishek/) [![Instagram](https://img.shields.io/badge/Instagram-red?style=for-the-badge&logo=instagram)](https://instagram.com/abh1sheksk)
+<br>
+- 🎓2nd Year B.Tech CSE Data Science @ MUJ
+- 💻 Learning Machine Learning & AI Systems
+- 🚀 Building SweatSync-AI based sweat monitoring and disease prediction system
+<hr>
+
+[![My Skills](https://skillicons.dev/icons?i=python,java,cpp,c,mysql,git,github,css,html,js,ts,react,nodejs)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=tensorflow,pytorch,)](https://skillicons.dev)
+
+<hr>
