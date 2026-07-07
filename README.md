@@ -13,6 +13,6 @@
 <hr>
 
 [![My Skills](https://skillicons.dev/icons?i=python,java,cpp,c,mysql,git,github,css,html,js,ts,react,nodejs)](https://skillicons.dev)
-[![My Skills](https://skillicons.dev/icons?i=tensorflow,pytorch,)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=tensorflow,pytorch,scikitlearn)](https://skillicons.dev)
 
 <hr>
