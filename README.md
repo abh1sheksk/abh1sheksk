@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/koerabhishek/) [![Instagram](https://img.shields.io/badge/Instagram-red?style=for-the-badge&logo=instagram)](https://instagram.com/abh1sheksk)
 <br>
 - 🎓2nd Year B.Tech CSE Data Science @ MUJ
-- 💻 Learning Machine Learning & AI Systems
+- 💻 Currently banging my head on LLM orchestration using LangChain
 - 🚀 Building SweatSync-AI based sweat monitoring and disease prediction system
 <hr>
 
